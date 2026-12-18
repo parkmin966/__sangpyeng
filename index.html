@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1678년 상평통보 주전과 조선 화폐 제도의 전환 | 학술 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #F7F3EB;
+      --bg-card: #FFFDFA;
+      --bg-soft: #EFE9DD;
+      --ink: #231C16;
+      --ink-muted: #6B5D4F;
+      --brass: #9A6B2F;
+      --brass-soft: #F2E7D3;
+      --before: #8C4A32;
+      --before-soft: #F6EAE4;
+      --after: #2B4C59;
+      --after-soft: #E5EDF0;
+      --border: #DDD3C2;
+      --border-strong: #C6B9A3;
+      --shadow: 0 8px 24px rgba(35, 28, 22, 0.06);
+      --radius: 12px;
+      --serif: 'Noto Serif KR', Georgia, serif;
+      --sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-paper);
+      background-image:
+        radial-gradient(rgba(107, 93, 79, 0.04) 1px, transparent 0),
+        radial-gradient(rgba(154, 107, 47, 0.03) 1px, transparent 0);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--after);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* 상단 스티키 내비게이션 */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 243, 235, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 60px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 0.35rem 0;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.4rem 0.72rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--brass-soft);
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    /* 히어로 영역 */
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+      max-width: 820px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .emblem-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.45rem;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--brass);
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3.4vw, 2.55rem);
+      line-height: 1.32;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-family: var(--serif);
+      font-size: clamp(1rem, 1.8vw, 1.18rem);
+      color: var(--ink-muted);
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.25rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink-muted);
+    }
+
+    .badge.before {
+      background: var(--before-soft);
+      border-color: rgba(140, 74, 50, 0.25);
+      color: var(--before);
+    }
+
+    .badge.after {
+      background: var(--after-soft);
+      border-color: rgba(43, 76, 89, 0.25);
+      color: var(--after);
+    }
+
+    .badge.brass {
+      background: var(--brass-soft);
+      border-color: rgba(154, 107, 47, 0.3);
+      color: #6E4A1D;
+    }
+
+    /* 핵심 지표 카드 4개 */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--brass);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .kpi-card.is-after { border-top-color: var(--after); }
+    .kpi-card.is-before { border-top-color: var(--before); }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .kpi-value {
+      font-family: var(--serif);
+      font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .kpi-note {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* 섹션 공통 */
+    section {
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 1.75rem;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--brass);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-desc {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      max-width: 780px;
+    }
+
+    /* 필터 탭 */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--ink-muted);
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.55rem 0.95rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--brass);
+      color: var(--ink);
+    }
+
+    .tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFDFA;
+    }
+
+    /* 정책 시행 전·후 비교 카드 */
+    .compare-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .compare-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .compare-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 1rem 1.25rem;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .compare-title {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .compare-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #FFFDFA;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .compare-body {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+    }
+
+    .compare-body.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .compare-body.cols-1 {
+      grid-template-columns: 1fr;
+    }
+
+    .compare-col {
+      padding: 1.15rem 1.25rem;
+      border-right: 1px solid var(--border);
+    }
+
+    .compare-col:last-child {
+      border-right: none;
+    }
+
+    .compare-col.hidden {
+      display: none;
+    }
+
+    .col-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.16rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.55rem;
+    }
+
+    .col-tag.before {
+      background: var(--before-soft);
+      color: var(--before);
+    }
+
+    .col-tag.pivot {
+      background: var(--brass-soft);
+      color: #6E4A1D;
+    }
+
+    .col-tag.after {
+      background: var(--after-soft);
+      color: var(--after);
+    }
+
+    .compare-col p {
+      font-size: 0.92rem;
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .compare-foot {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0.7rem 1.25rem;
+      background: #FAF6EE;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .fn-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--after);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.15rem 0.48rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .fn-btn:hover {
+      background: var(--after);
+      border-color: var(--after);
+      color: #FFFDFA;
+    }
+
+    /* 타임스팬 SVG & 연표 */
+    .timeline-shell {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    .svg-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .timespan-svg {
+      width: 100%;
+      min-width: 560px;
+      height: auto;
+      display: block;
+    }
+
+    .span-item {
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .span-item:hover {
+      opacity: 0.88;
+    }
+
+    .span-item.selected rect.bar {
+      stroke: var(--ink);
+      stroke-width: 2.2;
+    }
+
+    .detail-panel {
+      position: sticky;
+      top: 76px;
+      border-top: 4px solid var(--brass);
+    }
+
+    .detail-period {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brass);
+      margin-bottom: 0.3rem;
+    }
+
+    .detail-title {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.6rem;
+    }
+
+    .detail-desc {
+      font-size: 0.92rem;
+      color: var(--ink);
+      margin-bottom: 0.85rem;
+    }
+
+    .detail-meta {
+      background: var(--bg-soft);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .detail-meta strong {
+      color: var(--ink);
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.25rem;
+    }
+
+    .event-card {
+      text-align: left;
+      appearance: none;
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      font-family: var(--sans);
+    }
+
+    .event-card:hover {
+      border-color: var(--brass);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+
+    .event-card.selected {
+      border-color: var(--ink);
+      background: #FAF6EE;
+    }
+
+    .event-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--after);
+      margin-bottom: 0.25rem;
+    }
+
+    .event-card.is-crisis .event-date {
+      color: var(--before);
+    }
+
+    .event-name {
+      font-family: var(--serif);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+
+    .event-brief {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.48;
+    }
+
+    /* 환산기 */
+    .converter-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    .calc-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .input-wrap {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: #FFFDFA;
+      overflow: hidden;
+    }
+
+    .input-wrap:focus-within {
+      border-color: var(--brass);
+      box-shadow: 0 0 0 3px rgba(154, 107, 47, 0.14);
+    }
+
+    .input-wrap input {
+      width: 100%;
+      border: none;
+      outline: none;
+      background: transparent;
+      padding: 0.65rem 0.75rem;
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .input-unit {
+      padding: 0 0.75rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--bg-soft);
+      align-self: stretch;
+      display: flex;
+      align-items: center;
+      border-left: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    .calc-divider {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--brass);
+      font-weight: 700;
+      margin: 0.65rem 0;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 1rem;
+    }
+
+    .preset-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-soft);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.36rem 0.7rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .preset-btn:hover {
+      background: var(--brass-soft);
+      border-color: var(--brass);
+    }
+
+    .calc-notice {
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      background: var(--before-soft);
+      border-left: 3px solid var(--before);
+      font-size: 0.84rem;
+      color: var(--before);
+      font-weight: 500;
+    }
+
+    .ratio-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+
+    .ratio-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-family: var(--serif);
+      font-weight: 700;
+    }
+
+    .ratio-line span.coin { color: var(--brass); }
+    .ratio-line span.silver { color: var(--after); }
+
+    /* 만기요람 편제 & 흐름도 */
+    .mangi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .bar-track {
+      height: 18px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      overflow: hidden;
+      display: flex;
+      margin: 0.8rem 0 0.5rem;
+      border: 1px solid var(--border);
+    }
+
+    .bar-seg-a {
+      width: 54.5%;
+      background: var(--after);
+    }
+
+    .bar-seg-b {
+      width: 45.5%;
+      background: var(--brass);
+    }
+
+    .bar-legend {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 0.35rem;
+      vertical-align: middle;
+    }
+
+    .subcard-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.9rem;
+    }
+
+    .subcard {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+    }
+
+    .subcard h4 {
+      font-family: var(--serif);
+      font-size: 0.98rem;
+      color: var(--ink);
+      margin-bottom: 0.3rem;
+    }
+
+    .subcard p {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    /* 원문 본문 토글 패널 */
+    .accordion-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      appearance: none;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .accordion-panel {
+      margin-top: 0.75rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.6rem;
+      box-shadow: var(--shadow);
+    }
+
+    .accordion-panel.collapsed {
+      display: none;
+    }
+
+    .manuscript h3 {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      color: var(--ink);
+      margin: 1.25rem 0 0.55rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .manuscript h3:first-child {
+      margin-top: 0;
+    }
+
+    .manuscript p {
+      font-size: 0.96rem;
+      color: var(--ink);
+      line-height: 1.82;
+      margin-bottom: 0.9rem;
+      text-align: justify;
+    }
+
+    .inline-fn {
+      color: var(--after);
+      font-weight: 700;
+      font-size: 0.8em;
+      vertical-align: super;
+      margin-left: 1px;
+    }
+
+    /* 각주 & 출처 */
+    .footnote-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .footnote-item {
+      padding: 0.7rem 0.95rem;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .footnote-item.highlight {
+      background: var(--brass-soft);
+      border-color: var(--brass);
+      box-shadow: 0 0 0 2px rgba(154, 107, 47, 0.2);
+    }
+
+    .fn-num {
+      display: inline-block;
+      min-width: 28px;
+      font-weight: 700;
+      color: var(--brass);
+    }
+
+    .source-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .source-link {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .source-link:hover {
+      border-color: var(--after);
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    .source-link .src-cat {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--after);
+    }
+
+    .source-link .src-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .source-link .src-note {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    /* 푸터 */
+    footer {
+      padding: 2.25rem 0 3rem;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .footer-box strong {
+      color: var(--ink);
+    }
+
+    /* 반응형 */
+    @media (max-width: 960px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .compare-body {
+        grid-template-columns: 1fr;
+      }
+      .compare-body.cols-2 {
+        grid-template-columns: 1fr;
+      }
+      .compare-col {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .compare-col:last-child {
+        border-bottom: none;
+      }
+      .timeline-shell,
+      .converter-grid,
+      .mangi-grid {
+        grid-template-columns: 1fr;
+      }
+      .detail-panel {
+        position: static;
+      }
+      .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 2.25rem 0 1.75rem;
+      }
+      section {
+        padding: 2.5rem 0;
+      }
+      .kpi-grid,
+      .calc-row,
+      .event-grid,
+      .subcard-grid,
+      .source-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-brand span {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 상단 스티키 내비게이션 -->
+  <header class="sticky-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="#9A6B2F" stroke="#231C16" stroke-width="3" />
+          <circle cx="32" cy="32" r="22" fill="none" stroke="#F7F3EB" stroke-width="1.5" opacity="0.6" />
+          <rect x="22" y="22" width="20" height="20" rx="1.5" fill="#F7F3EB" stroke="#231C16" stroke-width="2.5" />
+        </svg>
+        <span>상평통보 아카이브</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 섹션 이동">
+        <a href="#compare">비교 개요</a>
+        <a href="#timeline">연표</a>
+        <a href="#converter">은·동전 환산</a>
+        <a href="#mangi">만기요람·유통 구조</a>
+        <a href="#manuscript">본문·각주</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 히어로 영역 -->
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="emblem-wrap" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="44" fill="#9A6B2F" stroke="#231C16" stroke-width="4" />
+              <circle cx="50" cy="50" r="36" fill="none" stroke="#F2E7D3" stroke-width="2" />
+              <rect x="36" y="36" width="28" height="28" rx="2" fill="#F7F3EB" stroke="#231C16" stroke-width="3.5" />
+              <text x="50" y="24" text-anchor="middle" fill="#231C16" font-family="Noto Serif KR, serif" font-size="13" font-weight="700">常</text>
+              <text x="50" y="85" text-anchor="middle" fill="#231C16" font-family="Noto Serif KR, serif" font-size="13" font-weight="700">平</text>
+              <text x="80" y="55" text-anchor="middle" fill="#231C16" font-family="Noto Serif KR, serif" font-size="13" font-weight="700">通</text>
+              <text x="20" y="55" text-anchor="middle" fill="#231C16" font-family="Noto Serif KR, serif" font-size="13" font-weight="700">寶</text>
+            </svg>
+          </div>
+          <div class="hero-eyebrow">Joseon Monetary Reform Archive · 1678–1808</div>
+          <h1>1678년 상평통보 주전과 조선 화폐 제도의 전환</h1>
+          <p class="hero-sub">숙종 4년 주전 공론화에서 《만기요람》 편제까지 — 정책 시행 전·후 비교</p>
+          <div class="hero-meta">
+            <span class="badge before">시행 전 · 구리 부족과 단속적 시도</span>
+            <span class="badge brass">전환점 · 1678년(숙종 4) 정탈</span>
+            <span class="badge after">시행 후 · 기축 화폐 정착과 정규 편제</span>
+          </div>
+        </div>
+
+        <!-- 핵심 지표 카드 4개 -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">주전 공론화·정탈 시점</div>
+            <div class="kpi-value">1678년</div>
+            <div class="kpi-note">숙종 4년 음력 1월 23일(을미), 대신·비변사 제신 인견 자리에서 주전·사용 정탈</div>
+          </div>
+          <div class="kpi-card is-after">
+            <div class="kpi-label">법정 은·동전 환산 기준</div>
+            <div class="kpi-value">400문 = 은 1냥</div>
+            <div class="kpi-note">1678년 윤3월 24일 《비변사등록》 34책 (40문 = 은 1돈, 4문 = 은 1푼)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">초기 누적 주조 규모</div>
+            <div class="kpi-value">약 450만 냥</div>
+            <div class="kpi-note">1678~1697년(숙종 23) 누적 주조, 일본산 구리 수입·무게 2전 5푼 동전 제작</div>
+          </div>
+          <div class="kpi-card is-before">
+            <div class="kpi-label">주전 중단 기간</div>
+            <div class="kpi-value">약 34년</div>
+            <div class="kpi-note">1697~1731년(영조 7), 원료 공급 불원활로 인한 주조 중단기</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 정책 시행 전·후 비교 -->
+    <section id="compare">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">01 · Policy Comparison</div>
+          <h2 class="section-title">정책 시행 전·후 비교 (1678년 이전 ↔ 19세기 초)</h2>
+          <p class="section-desc">
+            탭을 선택해 시행 전, 1678년 전환 조치, 시행 후의 변화를 나누어 살펴볼 수 있습니다. 각 항목 하단의 각주 번호 버튼을 누르면 원문 각주로 바로 이동합니다.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="비교 보기 필터">
+          <button class="tab-btn active" data-mode="all" type="button">나란히 보기(전 ↔ 후)</button>
+          <button class="tab-btn" data-mode="before" type="button">시행 전 (1678년 이전)</button>
+          <button class="tab-btn" data-mode="pivot" type="button">1678년 전환 조치</button>
+          <button class="tab-btn" data-mode="after" type="button">시행 후 (1678~19세기 초)</button>
+        </div>
+
+        <div class="compare-list" id="compareList"></div>
+      </div>
+    </section>
+
+    <!-- 2. 인터랙티브 시계열 국면 바 & 연표 -->
+    <section id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">02 · Timespan &amp; Chronology</div>
+          <h2 class="section-title">시계열 국면 바 및 사건 연표 (1678~1894)</h2>
+          <p class="section-desc">
+            미확인 연도별 꺾은선 추계 대신, 사료로 확인된 실제 기간 구간 막대와 핵심 사건 연표를 배치했습니다. 구간 막대나 연표 카드를 클릭하면 음력·간지 날짜와 출처를 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="timeline-shell">
+          <div class="card">
+            <div class="svg-scroll">
+              <svg class="timespan-svg" viewBox="0 0 680 315" role="img" aria-label="1678년부터 1894년까지 상평통보 정책 국면 타임스팬">
+                <!-- 배경 눈금선 (1670 ~ 1900) -->
+                <g stroke="#E3DACB" stroke-width="1" stroke-dasharray="3,4">
+                  <line x1="60" y1="28" x2="60" y2="275" />
+                  <line x1="175" y1="28" x2="175" y2="275" />
+                  <line x1="290" y1="28" x2="290" y2="275" />
+                  <line x1="405" y1="28" x2="405" y2="275" />
+                  <line x1="520" y1="28" x2="520" y2="275" />
+                  <line x1="635" y1="28" x2="635" y2="275" />
+                </g>
+
+                <!-- 연도 축 라벨 -->
+                <g fill="#6B5D4F" font-size="11" text-anchor="middle" font-family="Noto Sans KR, sans-serif">
+                  <text x="60" y="294">1670</text>
+                  <text x="175" y="294">1716</text>
+                  <text x="290" y="294">1762</text>
+                  <text x="405" y="294">1808</text>
+                  <text x="520" y="294">1854</text>
+                  <text x="635" y="294">1900</text>
+                </g>
+                <line x1="60" y1="275" x2="645" y2="275" stroke="#C6B9A3" stroke-width="1.5" />
+
+                <!-- 각 구간 바 -->
+                <!-- 1678 주전·법령 제정 (x=80) -->
+                <g class="span-item selected" data-event-id="e1678">
+                  <text x="60" y="47" fill="#231C16" font-size="11.5" font-weight="600">1678 주전·법령 제정</text>
+                  <rect class="bar" x="80" y="54" width="10" height="22" rx="4" fill="#9A6B2F" />
+                  <text x="98" y="69" fill="#6B5D4F" font-size="11">음력 1.23 정탈 · 윤3.24 은 연동 · 6.3 확대 · 9.28 사주전 금지</text>
+                </g>
+
+                <!-- 1678~1697 초기 대규모 주조 -->
+                <g class="span-item" data-event-id="e1678_1697">
+                  <text x="60" y="96" fill="#231C16" font-size="11.5" font-weight="600">1678~1697 초기 대규모 주조</text>
+                  <rect class="bar" x="80" y="103" width="48" height="22" rx="5" fill="#2B4C59" />
+                  <text x="136" y="118" fill="#2B4C59" font-size="11" font-weight="600">누적 약 450만 냥 (2전 5푼)</text>
+                </g>
+
+                <!-- 1697~1731 주전 중단 -->
+                <g class="span-item" data-event-id="e1697_1731">
+                  <text x="128" y="145" fill="#231C16" font-size="11.5" font-weight="600">1697~1731 주전 중단 (약 34년)</text>
+                  <rect class="bar" x="128" y="152" width="85" height="22" rx="5" fill="#8C4A32" />
+                  <text x="221" y="167" fill="#8C4A32" font-size="11" font-weight="600">원료 공급 불원활</text>
+                </g>
+
+                <!-- 1678~1798 협주 병존 및 폐지 -->
+                <g class="span-item" data-event-id="e1678_1798">
+                  <text x="60" y="194" fill="#231C16" font-size="11.5" font-weight="600">1678~1798 협주 병존 및 폐지(정조 22)</text>
+                  <rect class="bar" x="80" y="201" width="300" height="22" rx="5" fill="#B57A5C" />
+                  <circle cx="380" cy="212" r="5.5" fill="#8C4A32" stroke="#231C16" stroke-width="1.5" />
+                  <text x="392" y="216" fill="#6B5D4F" font-size="11">1798 협주 폐지</text>
+                </g>
+
+                <!-- 1808 만기요람 편제 / 1894 발행 중단 -->
+                <g class="span-item" data-event-id="e1808">
+                  <text x="355" y="243" fill="#231C16" font-size="11.5" font-weight="600">1808 《만기요람》</text>
+                  <rect class="bar" x="405" y="250" width="10" height="20" rx="4" fill="#2B4C59" />
+                </g>
+                <g class="span-item" data-event-id="e1894">
+                  <text x="556" y="243" fill="#231C16" font-size="11.5" font-weight="600">1894 발행 중단</text>
+                  <rect class="bar" x="615" y="250" width="10" height="20" rx="4" fill="#231C16" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- 하단 연표 카드 -->
+            <div class="event-grid" id="eventGrid"></div>
+          </div>
+
+          <!-- 우측 상세 패널 -->
+          <aside class="card detail-panel" id="detailPanel" aria-live="polite">
+            <div class="detail-period" id="detailPeriod"></div>
+            <h3 class="detail-title" id="detailTitle"></h3>
+            <p class="detail-desc" id="detailDesc"></p>
+            <div class="detail-meta" id="detailMeta"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 은·동전 환산기 -->
+    <section id="converter">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">03 · Legal Conversion Calculator</div>
+          <h2 class="section-title">《비변사등록》 34책(1678년 윤3월 24일) 법정 가치 환산기</h2>
+          <p class="section-desc">
+            「주전응행절목」·「행전절목」에 기록된 은과 동전의 법정 연동 기준을 양방향으로 계산할 수 있습니다. 어느 칸에든 숫자를 입력하면 즉시 환산됩니다.
+          </p>
+        </div>
+
+        <div class="converter-grid">
+          <div class="card">
+            <div class="calc-row">
+              <div class="field">
+                <label for="silverNyang">은 — 냥(兩)</label>
+                <div class="input-wrap">
+                  <input type="number" id="silverNyang" min="0" step="1" value="1" />
+                  <span class="input-unit">냥</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="silverDon">은 — 돈(錢)</label>
+                <div class="input-wrap">
+                  <input type="number" id="silverDon" min="0" step="1" value="0" />
+                  <span class="input-unit">돈</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="silverPun">은 — 푼(分)</label>
+                <div class="input-wrap">
+                  <input type="number" id="silverPun" min="0" step="1" value="0" />
+                  <span class="input-unit">푼</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-divider">⇅ 법정 기준 실시간 환산 ⇅</div>
+
+            <div class="field">
+              <label for="coinMun">상평통보 동전 — 문(文)</label>
+              <div class="input-wrap">
+                <input type="number" id="coinMun" min="0" step="1" value="400" />
+                <span class="input-unit">문</span>
+              </div>
+            </div>
+
+            <div class="preset-row" aria-label="빠른 예시 버튼">
+              <button class="preset-btn" type="button" data-mun="4">은 1푼 (4문)</button>
+              <button class="preset-btn" type="button" data-mun="40">은 1돈 (40문)</button>
+              <button class="preset-btn" type="button" data-mun="400">은 1냥 (400문)</button>
+              <button class="preset-btn" type="button" data-mun="4000">은 10냥 (4,000문)</button>
+            </div>
+
+            <div class="calc-notice">
+              ※ 법정 기준 환산치이며 실제 시장에서는 은귀전천(銀貴錢賤) 등 가치 변동이 발생했음.
+            </div>
+          </div>
+
+          <div class="card ratio-box">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--ink-muted);">법정 연동 기준 (1678년 윤3월 24일)</div>
+            <div class="ratio-line">
+              <span class="coin">동전 400문</span>
+              <span>=</span>
+              <span class="silver">은 1냥(兩)</span>
+            </div>
+            <div class="ratio-line">
+              <span class="coin">동전 40문</span>
+              <span>=</span>
+              <span class="silver">은 1돈(錢)</span>
+            </div>
+            <div class="ratio-line">
+              <span class="coin">동전 4문</span>
+              <span>=</span>
+              <span class="silver">은 1푼(分)</span>
+            </div>
+            <p style="font-size:0.82rem; color:var(--ink-muted); margin-top:0.25rem;">
+              출처: 《비변사등록》 34책, 숙종 4년(1678) 윤3월 24일 「주전응행절목」·「행전절목」 (동북아역사넷)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 만기요람 편제 및 주조·유통 흐름도 -->
+    <section id="mangi">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">04 · Institution &amp; Circulation</div>
+          <h2 class="section-title">《만기요람》 집옥재본 편제 도식 및 주조·유통 흐름도</h2>
+          <p class="section-desc">
+            1808년(순조 8) 서영보·심상규 등이 왕명으로 편찬한 《만기요람》의 권수 비율과 상평통보의 정상 유통 경로·시장 굴곡 경로를 함께 시각화했습니다.
+          </p>
+        </div>
+
+        <div class="mangi-grid">
+          <div class="card">
+            <div style="font-size:0.78rem; font-weight:700; color:var(--brass);">《만기요람》 집옥재본 권수 구성 (총 11권)</div>
+            <h3 style="font-family:var(--serif); font-size:1.2rem; margin-top:0.25rem;">1808년(순조 8) 서영보·심상규 등 왕명 편찬</h3>
+            <div class="bar-track" aria-label="재용편 6권, 군정편 5권 비율 막대">
+              <div class="bar-seg-a" title="재용편 6권 (62절목)"></div>
+              <div class="bar-seg-b" title="군정편 5권 (23절목)"></div>
+            </div>
+            <div class="bar-legend">
+              <span><span class="dot" style="background:var(--after);"></span><strong>「재용편」</strong> 6권 (62절목) · 54.5%</span>
+              <span><span class="dot" style="background:var(--brass);"></span><strong>「군정편」</strong> 5권 (23절목) · 45.5%</span>
+            </div>
+            <p style="font-size:0.86rem; color:var(--ink-muted); margin-top:0.9rem;">
+              화폐 주조가 임시 사업에 머물지 않고 18세기 후반~19세기 초 국가 재정 운영의 정규 편제로 자리 잡았음을 보여 주는 행정서입니다.
+            </p>
+          </div>
+
+          <div class="card">
+            <div style="font-size:0.78rem; font-weight:700; color:var(--after);">「재용편」 핵심 수록 항목</div>
+            <div class="subcard-grid">
+              <div class="subcard">
+                <h4>권4 「전화(錢貨)」</h4>
+                <p>주전(鑄錢)·용전(用錢)과 금·은·동·연 등 광물·화폐 정책 관련 사항 수록</p>
+              </div>
+              <div class="subcard">
+                <h4>권6 「제창(諸倉)」</h4>
+                <p>호조·선혜청·훈련도감 등의 국가 창고 체계 수록</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SVG 유통 흐름도 -->
+        <div class="card">
+          <div style="font-size:0.8rem; font-weight:700; color:var(--ink-muted); margin-bottom:0.65rem;">
+            상평통보 주조·유통의 정상 경로(상)와 굴곡 경로(하)
+          </div>
+          <div class="svg-scroll">
+            <svg viewBox="0 0 920 265" style="width:100%; min-width:680px; height:auto; display:block;" role="img" aria-label="상평통보 정상 유통 경로 및 굴곡 경로 흐름도">
+              <defs>
+                <marker id="arrowAfter" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0,0 L8,4 L0,8 Z" fill="#2B4C59" />
+                </marker>
+                <marker id="arrowBefore" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0,0 L8,4 L0,8 Z" fill="#8C4A32" />
+                </marker>
+              </defs>
+
+              <!-- 상단: 정상 유통 경로 -->
+              <text x="16" y="28" fill="#2B4C59" font-size="13" font-weight="700" font-family="Noto Sans KR, sans-serif">① 정상 주조·유통 경로</text>
+
+              <rect x="16" y="42" width="150" height="58" rx="10" fill="#E5EDF0" stroke="#2B4C59" stroke-width="1.5" />
+              <text x="91" y="67" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">면포 · 쌀</text>
+              <text x="91" y="85" text-anchor="middle" fill="#6B5D4F" font-size="10.5">교환용 물품 지급</text>
+
+              <line x1="166" y1="71" x2="198" y2="71" stroke="#2B4C59" stroke-width="2" marker-end="url(#arrowAfter)" />
+
+              <rect x="200" y="42" width="160" height="58" rx="10" fill="#E5EDF0" stroke="#2B4C59" stroke-width="1.5" />
+              <text x="280" y="67" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">동래 왜관 / 쓰시마</text>
+              <text x="280" y="85" text-anchor="middle" fill="#6B5D4F" font-size="10.5">대외 무역 창구</text>
+
+              <line x1="360" y1="71" x2="392" y2="71" stroke="#2B4C59" stroke-width="2" marker-end="url(#arrowAfter)" />
+
+              <rect x="394" y="42" width="146" height="58" rx="10" fill="#E5EDF0" stroke="#2B4C59" stroke-width="1.5" />
+              <text x="467" y="67" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">일본산 구리</text>
+              <text x="467" y="85" text-anchor="middle" fill="#6B5D4F" font-size="10.5">주전 원료 수입</text>
+
+              <line x1="540" y1="71" x2="572" y2="71" stroke="#2B4C59" stroke-width="2" marker-end="url(#arrowAfter)" />
+
+              <rect x="574" y="42" width="154" height="58" rx="10" fill="#F2E7D3" stroke="#9A6B2F" stroke-width="1.8" />
+              <text x="651" y="67" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">2전 5푼 동전</text>
+              <text x="651" y="85" text-anchor="middle" fill="#6E4A1D" font-size="10.5">1678~1697 약 450만 냥</text>
+
+              <line x1="728" y1="71" x2="760" y2="71" stroke="#2B4C59" stroke-width="2" marker-end="url(#arrowAfter)" />
+
+              <rect x="762" y="42" width="142" height="58" rx="10" fill="#E5EDF0" stroke="#2B4C59" stroke-width="1.5" />
+              <text x="833" y="67" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">지방 장시 확산</text>
+              <text x="833" y="85" text-anchor="middle" fill="#6B5D4F" font-size="10.5">국경 외 대부분 지역</text>
+
+              <!-- 구분선 -->
+              <line x1="16" y1="128" x2="904" y2="128" stroke="#DDD3C2" stroke-width="1" stroke-dasharray="4,4" />
+
+              <!-- 하단: 굴곡 경로 -->
+              <text x="16" y="156" fill="#8C4A32" font-size="13" font-weight="700" font-family="Noto Sans KR, sans-serif">② 초기 주조·유통의 굴곡 경로</text>
+
+              <rect x="16" y="170" width="154" height="68" rx="10" fill="#F6EAE4" stroke="#8C4A32" stroke-width="1.5" />
+              <text x="93" y="198" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">재료비 부담</text>
+              <text x="93" y="218" text-anchor="middle" fill="#6B5D4F" font-size="10.5">구리 원료 비중 높음</text>
+
+              <line x1="170" y1="204" x2="202" y2="204" stroke="#8C4A32" stroke-width="2" marker-end="url(#arrowBefore)" />
+
+              <rect x="204" y="170" width="166" height="68" rx="10" fill="#F6EAE4" stroke="#8C4A32" stroke-width="1.5" />
+              <text x="287" y="198" text-anchor="middle" fill="#231C16" font-size="12.5" font-weight="700">협주(挾鑄) 허용</text>
+              <text x="287" y="218" text-anchor="middle" fill="#6B5D4F" font-size="10.5">품삯 대신 잔여 재료 주조</text>
+
+              <line x1="370" y1="204" x2="402" y2="204" stroke="#8C4A32" stroke-width="2" marker-end="url(#arrowBefore)" />
+
+              <rect x="404" y="170" width="232" height="68" rx="10" fill="#F6EAE4" stroke="#8C4A32" stroke-width="1.5" />
+              <text x="520" y="196" text-anchor="middle" fill="#231C16" font-size="12" font-weight="700">납·흑연 악전 + 은귀전천 +</text>
+              <text x="520" y="216" text-anchor="middle" fill="#8C4A32" font-size="11.5" font-weight="600">원료 공급 불원활</text>
+
+              <line x1="636" y1="204" x2="668" y2="204" stroke="#8C4A32" stroke-width="2" marker-end="url(#arrowBefore)" />
+
+              <rect x="670" y="170" width="234" height="68" rx="10" fill="#FFFDFA" stroke="#8C4A32" stroke-width="1.8" />
+              <text x="787" y="196" text-anchor="middle" fill="#8C4A32" font-size="12" font-weight="700">1697~1731년 주전 중단 (약 34년)</text>
+              <text x="787" y="216" text-anchor="middle" fill="#231C16" font-size="11.5" font-weight="600">1798년(정조 22) 협주 폐지</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 원문 본문 뷰어 & 각주·공식 출처 -->
+    <section id="manuscript">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">05 · Manuscript &amp; References</div>
+          <h2 class="section-title">원문 본문 뷰어, 각주 및 공식 출처</h2>
+          <p class="section-desc">
+            아래 패널을 펼쳐 연구 본문 전문을 확인할 수 있으며, 본문·비교표의 각주 번호를 클릭하면 해당 각주가 강조 표시됩니다.
+          </p>
+        </div>
+
+        <button class="accordion-btn" id="toggleManuscript" type="button" aria-expanded="false" aria-controls="manuscriptPanel">
+          <span>원문 본문 전문 보기 (2. 동전 주조 공론화 · 3. 《만기요람》 편제와 유통의 굴곡)</span>
+          <span id="toggleIcon">＋ 펼치기</span>
+        </button>
+
+        <div class="accordion-panel collapsed manuscript" id="manuscriptPanel">
+          <h3>2. 숙종 4년(1678) 동전 주조 공론화와 기축 화폐의 출범</h3>
+          <p>
+            조선은 이미 이전 시기부터 동전을 유통시키려 시도했으나, 구리 원료 부족과 유통 여건의 한계로 정착시키지 못했다. 그러나 대기근을 거친 뒤인 1678년(숙종 4)에는 조정의 논의가 구체적인 실행 단계로 이어졌다. 《숙종실록》에 따르면 숙종 4년(1678) 음력 1월 23일(을미) 대신과 비변사 제신을 인견한 자리에서 동전을 주조해 사용하는 문제가 논의·정탈되었다.<a href="#fn-1" class="inline-fn" data-fn="1">1)</a> 같은 해 윤3월 24일 《비변사등록》 34책에 실린 「주전응행절목」·「행전절목」에는 동전의 법정 가치를 은과 연동해 동전 400문 = 은 1냥, 40문 = 은 1돈(錢), 4문 = 은 1푼(分)으로 정한 기준이 남아 있다.<a href="#fn-2" class="inline-fn" data-fn="2">2)</a>
+          </p>
+          <p>
+            이후 주전 논의는 지방으로 번져, 숙종 4년(1678) 음력 6월 3일(임신) 조정은 대신·비변사 제신을 인견한 자리에서 관서와 호남의 감영·병영에서도 주전하도록 결정했다.<a href="#fn-3" class="inline-fn" data-fn="3">3)</a> 같은 해 음력 9월 28일에는 영의정 허적의 의견에 따라 민간의 사주전(私鑄錢)을 금하고 발각 시 일죄(一罪)로 다스리는 통제 조치까지 뒤따랐다.<a href="#fn-4" class="inline-fn" data-fn="4">4)</a> 상평통보 주조에는 백성에게 교환 수단을 공급하려는 뜻과 함께 국가 재정을 확충하려는 목적이 크게 작용했다. 이렇게 출범한 상평통보는 고종대 고액 변형전과 개항기 신식 화폐가 도입되기 전까지 조선의 기축 화폐로 통용되었고, 1894년(고종 31)에 이르러 주조 발행이 중단되었다. 관찬 기록에서는 주로 동전(銅錢), 민간에서는 엽전(葉錢)이라 불렀다.<a href="#fn-5" class="inline-fn" data-fn="5">5)</a>
+          </p>
+
+          <h3>3. 《만기요람》 편제와 상평통보 주조·유통의 굴곡</h3>
+          <p>
+            조선 후기 화폐 제도의 운영 체계는 1808년(순조 8) 서영보·심상규 등이 왕명으로 편찬한 행정서 《만기요람》 「재용편」에 정리되어 있다. 집옥재본 기준 「재용편」 6권(62절목)과 「군정편」 5권(23절목)으로 이뤄진 이 문헌에서 「재용편」 권4 「전화(錢貨)」는 주전·용전과 금·은·동·연 등 광물·화폐 정책을, 권6 「제창(諸倉)」은 호조·선혜청·훈련도감 등의 창고 체계를 다룬다.<a href="#fn-6" class="inline-fn" data-fn="6">6)</a> 이는 화폐 주조가 임시 사업에 머물지 않고 18세기 후반~19세기 초 국가 재정 운영의 정규 편제로 자리 잡았음을 보여 준다.
+          </p>
+          <p>
+            초기 주조와 유통의 실상은 그리 순탄하지만은 않았다. 1678년 상평통보 주전이 시작된 뒤 관청은 동래 왜관을 통해 쓰시마에서 면포나 쌀을 주고 일본산 구리를 들여와 무게 2전 5푼짜리 동전을 만들었고, 1697년(숙종 23)까지 누적 약 450만 냥 규모를 주조했다.<a href="#fn-7" class="inline-fn" data-fn="7">7)</a> 다만 재료비 비중이 높은 구조 속에서 관청이 장인에게 품삯 대신 남은 재료와 용광로로 동전을 찍게 하는 협주(挾鑄)를 허용하자, 납·흑연이 섞인 저급 동전(악전)이 쏟아져 나왔다. 시장에서도 동전 발행 직후 은화를 더 선호하는 은귀전천(銀貴錢賤) 현상이 나타났고, 1697년(숙종 23)부터 1731년(영조 7)까지는 원료 공급이 원활하지 않아 약 34년간 주전이 중단되기도 했다.<a href="#fn-8" class="inline-fn" data-fn="8">8)</a> 유통 질서를 흔들던 협주 관행은 결국 1798년(정조 22)에 폐지되었다.<a href="#fn-9" class="inline-fn" data-fn="9">9)</a> 그럼에도 숙종 연간(1675~1720) 각지의 분산 주조·보급이 이어지면서 18세기에는 국경 지방을 제외한 대부분 지역과 지방 장시 거래에까지 동전 사용이 널리 퍼졌다.<a href="#fn-10" class="inline-fn" data-fn="10">10)</a>
+          </p>
+        </div>
+
+        <h3 style="font-family:var(--serif); font-size:1.2rem; margin:2rem 0 0.85rem;">각주 (1~10)</h3>
+        <ol class="footnote-list" id="footnoteList"></ol>
+
+        <h3 style="font-family:var(--serif); font-size:1.2rem; margin:2rem 0 0.85rem;">공식 사료 및 연구 출처</h3>
+        <div class="source-grid" id="sourceGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-box">
+        <div><strong>사실관계 표기 기준</strong></div>
+        <div>· 본 아카이브에 기재된 실록·《비변사등록》의 날짜는 모두 <strong>음력 기준(간지 병기)</strong>입니다.</div>
+        <div>· 상평통보는 고종대 고액 변형전과 개항기 신식 화폐 도입 이전까지 조선의 기축 화폐로 통용되었으며, 1894년(고종 31) 주조 발행이 중단되었습니다.</div>
+        <div>· 미확인 연도별 통계나 임의의 곡물 수치는 배제하고, 사료 및 공식 백과·학술 포털에서 확인된 수치와 기간만 수록했습니다.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 비교 데이터 5개 항목
+    const COMPARISONS = [
+      {
+        num: "1",
+        title: "화폐 지위 및 통용 범위",
+        before: "이전 시기부터 동전 유통을 시도했으나 정착에 실패하여 기축 화폐로 자리 잡지 못했다.",
+        pivot: "1678년(숙종 4) 상평통보 주조·사용을 결정하며 공식 유통 체계를 출범시켰다.",
+        after: "고종대 고액 변형전과 개항기 신식 화폐 도입 이전까지 기축 화폐로 통용되었고 1894년(고종 31) 발행이 중단되었다. 관찬 기록에서는 ‘동전(銅錢)’, 민간에서는 ‘엽전(葉錢)’으로 불렀다.",
+        footnotes: [5]
+      },
+      {
+        num: "2",
+        title: "조정 논의 및 지역 확산",
+        before: "중앙·지방을 아우르는 지속적 주조·보급 체계가 자리 잡지 못한 단속적 시도 단계였다.",
+        pivot: "1678년 음력 1월 23일(을미) 대신·비변사 제신 인견에서 주전을 정탈하고, 6월 3일(임신) 관서·호남 감영·병영으로 확대 결정했다.",
+        after: "숙종 연간(1675~1720) 각지의 분산 주조·보급이 이어지며 18세기에는 국경 지방을 제외한 대부분 지역과 지방 장시 거래에까지 동전 사용이 널리 퍼졌다.",
+        footnotes: [1, 3, 10]
+      },
+      {
+        num: "3",
+        title: "가치 기준 및 통제 법령",
+        before: "은·현물 중심 거래 관행 속에서 동전의 법정 연동 기준과 사주전 통제 법령이 정착되지 않았다.",
+        pivot: "윤3월 24일 《비변사등록》 34책 「주전응행절목」·「행전절목」으로 동전 400문 = 은 1냥, 40문 = 은 1돈(錢), 4문 = 은 1푼(分) 기준을 정했다.",
+        after: "9월 28일 영의정 허적의 의견에 따라 민간의 사주전(私鑄錢)을 금하고 발각 시 일죄(一罪)로 다스리는 통제 조치가 시행되었다.",
+        footnotes: [2, 4]
+      },
+      {
+        num: "4",
+        title: "국가 재정 편제",
+        before: "지속적 화폐 운용·창고 체계를 포괄하는 정규 행정 편제가 갖춰지지 않았다.",
+        pivot: "1678년 주전 출범을 계기로 중앙·지방 관서의 화폐 주조와 재정 연계가 본격화되었다.",
+        after: "1808년(순조 8) 《만기요람》(서영보·심상규 등 편찬) 「재용편」 권4 「전화(錢貨)」와 권6 「제창(諸倉)」에 정규 편제로 수록되었다.",
+        footnotes: [6]
+      },
+      {
+        num: "5",
+        title: "정책 목적 및 시장의 굴곡",
+        before: "구리 원료 부족과 유통 여건의 한계로 인해 정책이 반복적으로 좌초되었다.",
+        pivot: "백성에게 교환 수단을 공급하는 목적과 국가 재정을 확충하려는 목적이 함께 작용하며 주전을 시작했다.",
+        after: "1678~1697년 누적 약 450만 냥을 주조했으나, 협주 허용에 따른 납·흑연 악전, 은귀전천(銀貴錢賤), 원료 불원활로 인한 약 34년 주전 중단(1697~1731), 1798년 협주 폐지 등 굴곡이 병존했다.",
+        footnotes: [7, 8, 9]
+      }
+    ];
+
+    // 연표/타임스팬 데이터
+    const EVENTS = [
+      {
+        id: "e1678",
+        date: "1678년 (숙종 4)",
+        name: "주전 정탈 및 법령 제정",
+        brief: "음력 1.23 정탈 · 윤3.24 은 연동 · 6.3 지방 확대 · 9.28 사주전 금지",
+        desc: "대신과 비변사 제신을 인견한 자리에서 동전 주조·사용을 정탈(음력 1월 23일 을미)한 뒤, 윤3월 24일 은 연동 법정 가치(400문=은 1냥)를 마련하고 6월 3일(임신) 관서·호남 감영·병영 확대, 9월 28일 허적 의견에 따른 사주전 일죄 금지로 이어졌다.",
+        source: "《숙종실록》 권7 · 《비변사등록》 34책",
+        crisis: false
+      },
+      {
+        id: "e1678_1697",
+        date: "1678~1697년",
+        name: "초기 대규모 주조 (약 450만 냥)",
+        brief: "일본산 구리 수입 · 2전 5푼 동전 제작",
+        desc: "동래 왜관을 통해 쓰시마에서 면포나 쌀을 주고 일본산 구리를 들여와 무게 2전 5푼짜리 상평통보를 제작했다. 숙종 23년(1697)까지 누적 약 450만 냥 규모가 주조되었다.",
+        source: "원유한 《조선후기 화폐사연구》(1975) · 한국학중앙연구원 「협주」",
+        crisis: false
+      },
+      {
+        id: "e1697_1731",
+        date: "1697~1731년",
+        name: "주전 중단 (약 34년)",
+        brief: "원료 공급 불원활로 주조 중단",
+        desc: "숙종 23년(1697)부터 영조 7년(1731)까지 원료 공급이 원활하지 않아 약 34년간 주전이 중단되었다. 시장의 은귀전천 현상과 함께 초기 유통의 대표적인 굴곡이다.",
+        source: "동북아역사넷 · 한국학진흥사업 성과포털 「당십전」",
+        crisis: true
+      },
+      {
+        id: "e1678_1798",
+        date: "1678~1798년",
+        name: "협주 병존 및 폐지 (정조 22)",
+        brief: "납·흑연 악전 양산으로 1798년 폐지",
+        desc: "재료비 비중이 높은 구조 속에서 관청이 장인에게 품삯 대신 남은 재료와 용광로로 동전을 찍게 하는 협주(挾鑄)를 허용해 악전이 쏟아졌고, 1798년(정조 22) 폐지되었다.",
+        source: "《정조실록》 · 한국학중앙연구원 「협주」",
+        crisis: true
+      },
+      {
+        id: "e1808",
+        date: "1808년 (순조 8)",
+        name: "《만기요람》 편제",
+        brief: "「재용편」 권4 「전화」·권6 「제창」 수록",
+        desc: "서영보·심상규 등이 왕명으로 편찬한 행정서 《만기요람》에 화폐 정책과 창고 체계가 정규 편제로 정리되었다.",
+        source: "《한국민족문화대백과사전》 「만기요람」",
+        crisis: false
+      },
+      {
+        id: "e1894",
+        date: "1894년 (고종 31)",
+        name: "주조 발행 중단",
+        brief: "기축 화폐로서의 발행 마감",
+        desc: "고종대 고액 변형전과 개항기 신식 화폐가 도입되기 전까지 기축 화폐로 통용된 상평통보는 1894년(고종 31) 주조 발행이 중단되었다.",
+        source: "《한국민족문화대백과사전》 「상평통보」·「화폐」",
+        crisis: false
+      }
+    ];
+
+    // 각주 1~10
+    const FOOTNOTES = [
+      { id: 1, text: "《숙종실록》 권7, 숙종 4년(1678) 음력 1월 23일(을미)." },
+      { id: 2, text: "《비변사등록》 34책, 숙종 4년(1678) 윤3월 24일, 「주전응행절목」·「행전절목」; 동북아역사넷 「조선의 은 중개무역」 참조." },
+      { id: 3, text: "《숙종실록》 권7, 숙종 4년(1678) 음력 6월 3일(임신)." },
+      { id: 4, text: "《숙종실록》 권7, 숙종 4년(1678) 음력 9월 28일." },
+      { id: 5, text: "《한국민족문화대백과사전》 「상평통보」·「화폐」·「화폐 단위」 참조." },
+      { id: 6, text: "《한국민족문화대백과사전》 「만기요람」 참조." },
+      { id: 7, text: "원유한, 《조선후기 화폐사연구》(1975) 및 한국학중앙연구원 「협주」 해설 참조." },
+      { id: 8, text: "동북아역사넷 「조선의 은 중개무역」; 한국학진흥사업 성과포털 「당십전」 참조." },
+      { id: 9, text: "《정조실록》 정조 22년(1798) 관련 기사 및 한국학중앙연구원 「협주」 해설 참조." },
+      { id: 10, text: "《한국민족문화대백과사전》 「상평통보」; 부산광역시 사료총서 제19권 참조." }
+    ];
+
+    // 공식 출처 목록
+    const SOURCES = [
+      { cat: "1차 사료 · 실록", title: "《숙종실록》 권7, 숙종 4년(1678) 1월 23일 을미", note: "국사편찬위원회 조선왕조실록 DB", url: "https://sillok.history.go.kr/search/inspectionDayList.do?id=wsa_104010&did=wsa_10401023" },
+      { cat: "1차 사료 · 실록", title: "《숙종실록》 권7, 숙종 4년(1678) 6월 3일 임신", note: "국사편찬위원회 조선왕조실록 DB", url: "https://sillok.history.go.kr/search/inspectionDayList.do?id=ksa_104060&did=ksa_10406003" },
+      { cat: "1차 사료 · 실록", title: "《숙종실록》 권7, 숙종 4년(1678) 9월 28일", note: "허적 건의 및 사주전 일죄 금지", url: "https://sillok.history.go.kr/id/wsa_10409028_002" },
+      { cat: "1차 사료 · 등록", title: "《비변사등록》 34책 (동북아역사넷)", note: "숙종 4년 윤3월 24일 · 400문 = 은 1냥", url: "https://contents.nahf.or.kr/item/item.do?levelId=edeah.d_0004_0020_0030_0020" },
+      { cat: "한국민족문화대백과", title: "「상평통보」", note: "한국학중앙연구원", url: "https://encykorea.aks.ac.kr/Article/E0027386" },
+      { cat: "한국민족문화대백과", title: "「화폐」", note: "한국학중앙연구원", url: "https://encykorea.aks.ac.kr/Article/E0064923" },
+      { cat: "한국민족문화대백과", title: "「화폐 단위」", note: "한국학중앙연구원", url: "https://encykorea.aks.ac.kr/Contents/Item/E0064924" },
+      { cat: "한국민족문화대백과", title: "「만기요람」", note: "집옥재본 재용편 6권·군정편 5권", url: "https://encykorea.aks.ac.kr/Article/E0017551" },
+      { cat: "학술 포털", title: "「당십전」 (1697~1731년 주전 중단)", note: "한국학진흥사업 성과포털", url: "http://waks.aks.ac.kr/rsh/dir/rview.aspx?rshID=AKS-2007-AEZ-3101&dataID=AKS-2013-CKD-1240001_DIC@00014605" },
+      { cat: "사료총서", title: "부산광역시 사료총서 제19권", note: "동전 유통 및 지방 거래 관련", url: "https://busandabom.net/data/history/ebook/saryochongseo_19.pdf" }
+    ];
+
+    // 비교 카드 렌더링
+    function renderComparisons(mode = "all") {
+      const container = document.getElementById("compareList");
+      container.innerHTML = COMPARISONS.map(item => {
+        const showBefore = mode === "all" || mode === "before";
+        const showPivot = mode === "all" || mode === "pivot";
+        const showAfter = mode === "all" || mode === "after";
+        const bodyClass = mode === "all" ? "compare-body" : "compare-body cols-1";
+        const fnButtons = item.footnotes.map(n =>
+          `<button class="fn-btn" type="button" data-fn="${n}">[${n}]</button>`
+        ).join("");
+        return `
+          <article class="compare-card">
+            <div class="compare-head">
+              <div class="compare-title">
+                <span class="compare-num">${item.num}</span>
+                <span>${item.title}</span>
+              </div>
+              <span style="font-size:0.78rem; color:var(--ink-muted);">비교 항목 ${item.num} / 5</span>
+            </div>
+            <div class="${bodyClass}">
+              <div class="compare-col ${showBefore ? "" : "hidden"}">
+                <span class="col-tag before">시행 전 (1678년 이전)</span>
+                <p>${item.before}</p>
+              </div>
+              <div class="compare-col ${showPivot ? "" : "hidden"}">
+                <span class="col-tag pivot">1678년 전환 조치</span>
+                <p>${item.pivot}</p>
+              </div>
+              <div class="compare-col ${showAfter ? "" : "hidden"}">
+                <span class="col-tag after">시행 후 (1678~19세기 초)</span>
+                <p>${item.after}</p>
+              </div>
+            </div>
+            <div class="compare-foot">
+              <span>관련 각주:</span> ${fnButtons}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".fn-btn").forEach(btn => {
+        btn.addEventListener("click", () => jumpToFootnote(btn.dataset.fn));
+      });
+    }
+
+    // 연표 카드 및 상세 패널
+    function selectEvent(id) {
+      const ev = EVENTS.find(e => e.id === id) || EVENTS[0];
+      document.getElementById("detailPeriod").textContent = ev.date;
+      document.getElementById("detailTitle").textContent = ev.name;
+      document.getElementById("detailDesc").textContent = ev.desc;
+      document.getElementById("detailMeta").innerHTML = `
+        <div><strong>핵심 요약:</strong> ${ev.brief}</div>
+        <div><strong>근거 사료·출처:</strong> ${ev.source}</div>
+      `;
+
+      document.querySelectorAll(".span-item").forEach(el => {
+        el.classList.toggle("selected", el.dataset.eventId === ev.id);
+      });
+      document.querySelectorAll(".event-card").forEach(el => {
+        el.classList.toggle("selected", el.dataset.eventId === ev.id);
+      });
+    }
+
+    function renderEvents() {
+      const grid = document.getElementById("eventGrid");
+      grid.innerHTML = EVENTS.map(ev => `
+        <button class="event-card ${ev.crisis ? "is-crisis" : ""}" type="button" data-event-id="${ev.id}">
+          <div class="event-date">${ev.date}</div>
+          <div class="event-name">${ev.name}</div>
+          <div class="event-brief">${ev.brief}</div>
+        </button>
+      `).join("");
+
+      grid.querySelectorAll(".event-card").forEach(card => {
+        card.addEventListener("click", () => selectEvent(card.dataset.eventId));
+      });
+      document.querySelectorAll(".span-item").forEach(span => {
+        span.addEventListener("click", () => selectEvent(span.dataset.eventId));
+      });
+      selectEvent("e1678");
+    }
+
+    // 각주 및 출처 렌더링
+    function renderFootnotesAndSources() {
+      document.getElementById("footnoteList").innerHTML = FOOTNOTES.map(f => `
+        <li class="footnote-item" id="fn-${f.id}">
+          <span class="fn-num">[${f.id}]</span>${f.text}
+        </li>
+      `).join("");
+
+      document.getElementById("sourceGrid").innerHTML = SOURCES.map(s => `
+        <a class="source-link" href="${s.url}" target="_blank" rel="noopener noreferrer">
+          <span class="src-cat">${s.cat}</span>
+          <span class="src-title">${s.title} ↗</span>
+          <span class="src-note">${s.note}</span>
+        </a>
+      `).join("");
+    }
+
+    function jumpToFootnote(num) {
+      const el = document.getElementById(`fn-${num}`);
+      if (!el) return;
+      document.querySelectorAll(".footnote-item.highlight").forEach(i => i.classList.remove("highlight"));
+      el.classList.add("highlight");
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    // 실시간 은·동전 양방향 환산기 (1냥 = 10돈 = 100푼 = 400문)
+    const nyangInput = document.getElementById("silverNyang");
+    const donInput = document.getElementById("silverDon");
+    const punInput = document.getElementById("silverPun");
+    const munInput = document.getElementById("coinMun");
+
+    function updateFromSilver() {
+      const n = Math.max(0, Number(nyangInput.value) || 0);
+      const d = Math.max(0, Number(donInput.value) || 0);
+      const p = Math.max(0, Number(punInput.value) || 0);
+      const totalMun = Math.round(n * 400 + d * 40 + p * 4);
+      munInput.value = totalMun;
+    }
+
+    function updateFromMun() {
+      const m = Math.max(0, Number(munInput.value) || 0);
+      const totalPun = m / 4;
+      const nyang = Math.floor(totalPun / 100);
+      const don = Math.floor((totalPun % 100) / 10);
+      const pun = Number((totalPun % 10).toFixed(2));
+      nyangInput.value = nyang;
+      donInput.value = don;
+      punInput.value = pun;
+    }
+
+    [nyangInput, donInput, punInput].forEach(inp => inp.addEventListener("input", updateFromSilver));
+    munInput.addEventListener("input", updateFromMun);
+
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        munInput.value = btn.dataset.mun;
+        updateFromMun();
+      });
+    });
+
+    // 필터 탭 이벤트
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderComparisons(btn.dataset.mode);
+      });
+    });
+
+    // 원문 본문 토글
+    const toggleBtn = document.getElementById("toggleManuscript");
+    const panel = document.getElementById("manuscriptPanel");
+    const toggleIcon = document.getElementById("toggleIcon");
+    toggleBtn.addEventListener("click", () => {
+      const isCollapsed = panel.classList.toggle("collapsed");
+      toggleBtn.setAttribute("aria-expanded", String(!isCollapsed));
+      toggleIcon.textContent = isCollapsed ? "＋ 펼치기" : "－ 접기";
+    });
+
+    // 본문 각주 클릭
+    document.querySelectorAll(".inline-fn").forEach(a => {
+      a.addEventListener("click", e => {
+        e.preventDefault();
+        jumpToFootnote(a.dataset.fn);
+      });
+    });
+
+    // 초기화
+    renderComparisons("all");
+    renderEvents();
+    renderFootnotesAndSources();
+  </script>
+</body>
+</html>
